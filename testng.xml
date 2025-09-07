@@ -1,0 +1,12 @@
+<suite name="nopCommerce Suite" parallel="tests" thread-count="1">
+  <test name="E2E">
+    <classes>
+      <class name="tests.TC001_VerifyAllUIElementsOnHomePage_Test"/>
+    </classes>
+  </test>
+  <test name="Auth">
+    <classes>
+      <class name="tests.Search_Filter_Sort_Test"/>
+    </classes>
+  </test>
+</suite>
